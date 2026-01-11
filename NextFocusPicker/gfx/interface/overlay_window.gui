@@ -1,0 +1,34 @@
+guiTypes = {
+    containerWindowType = {
+        name = "my_focus_tree_overlay"
+        # This tells the game to attach it to the Focus Tree window
+        parent_window_name = "countrynationalfocusview" 
+        
+        # Position relative to the top-left of the focus tree window
+        position = { x = 150 y = 150 } 
+        size = { width = 250 height = 200 }
+        moveable = yes # Let the player drag it around
+
+        background = {
+            name = "Background"
+            spriteType = "GFX_tiled_window_thin_border"
+        }
+
+        instantTextBoxType = {
+            name = "overlay_title"
+            position = { x = 0 y = 15 }
+            font = "hoi_24header"
+            text = "Overlay Menu"
+            maxWidth = 250
+            format = center
+        }
+
+        buttonType = {
+            name = "test_button"
+            position = { x = 60 y = 100 }
+            spriteType = "GFX_button_123x34"
+            buttonText = "Click Me"
+            font = "hoi_18mbs"
+        }
+    }
+}

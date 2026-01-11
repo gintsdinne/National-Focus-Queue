@@ -1,0 +1,17 @@
+scripted_gui = {
+    my_focus_tree_overlay_logic = {
+        window_name = "my_focus_tree_overlay"
+        
+        # This ensures the window is always visible when the focus tree is open
+        visible = {
+            always = yes
+        }
+
+        effects = {
+            # Code to run when the 'test_button' is clicked
+            test_button = {
+                add_political_power = 5
+            }
+        }
+    }
+}
